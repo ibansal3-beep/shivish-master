@@ -1,0 +1,158 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,top=23mm,bottom=22mm]{geometry}
+\usepackage{fontspec,graphicx,xcolor,booktabs,longtable,tabularx,array,enumitem,microtype,needspace}
+\setmainfont{TeXGyrePagella}\setsansfont{Noto Sans}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,calc,patterns.meta}
+\usepackage{titlesec,fancyhdr,lastpage,hyperref,xurl,tcolorbox}
+\tcbuselibrary{breakable,skins}
+\definecolor{Ivory}{HTML}{F3EDE3}\definecolor{Umber}{HTML}{302C27}\definecolor{Sand}{HTML}{D5B9A0}\definecolor{Clay}{HTML}{885B50}\definecolor{Sage}{HTML}{5E6B51}\definecolor{Soft}{HTML}{DEE1D5}\definecolor{Rule}{HTML}{DED3C8}
+\hypersetup{colorlinks=true,linkcolor=Umber,urlcolor=Clay,pdftitle={SHIVISH Pattern Concepts and Repeat-Tile Studies: Permanent Legacy Record},pdfauthor={SHIVISH Pattern Archive}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=2pt}
+\titleformat{\section}{\Large\bfseries\sffamily\color{Umber}}{\thesection.}{.6em}{}[\color{Rule}\titlerule]
+\titleformat{\subsection}{\large\bfseries\sffamily\color{Umber}}{\thesubsection}{.5em}{}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\scriptsize\color{Clay} SHIVISH / PATTERN HERITAGE ARCHIVE}\fancyhead[R]{\sffamily\scriptsize\color{Umber} PAT-ARCH-001 / V1.0}\fancyfoot[L]{\sffamily\scriptsize 19 DECEMBER 2026 / HISTORICAL RECORD}\fancyfoot[R]{\sffamily\scriptsize\thepage\ / \pageref{LastPage}}\renewcommand{\headrulewidth}{.3pt}
+\newtcolorbox{notebox}[1][]{enhanced,breakable,colback=Ivory,colframe=Sand,boxrule=.45pt,arc=1mm,left=3mm,right=3mm,top=2mm,bottom=2mm,#1}
+\newtcolorbox{darkbox}[1][]{enhanced,breakable,colback=Umber,colframe=Umber,coltext=white,boxrule=0pt,arc=1mm,left=4mm,right=4mm,top=3mm,bottom=3mm,#1}
+\newcommand{\asset}[1]{{\scriptsize\nolinkurl{#1}}}
+\newcommand{\img}[3]{\begin{figure}[htbp]\centering\includegraphics[width=.97\linewidth,height=#2,keepaspectratio]{assets/#1}\caption{#3}\end{figure}}
+\begin{document}
+\thispagestyle{empty}\pagecolor{Ivory}\color{Umber}\vspace*{19mm}
+{\sffamily\large SHIVISH / HERITAGE ARCHIVE \hfill VOLUME 03}\par\vspace{18mm}
+{\fontsize{49}{58}\selectfont\bfseries SHIVISH}\par\vspace{3mm}
+{\sffamily\fontsize{19}{25}\selectfont PATTERN CONCEPTS \& REPEAT-TILE STUDIES}\par\vspace{9mm}\color{Clay}\rule{\linewidth}{1.2pt}\color{Umber}\par\vspace{9mm}
+{\fontsize{20}{28}\selectfont Permanent record of the Jaipur-rooted pattern language, selected lattice geometry, botanical companions and surviving working files}\par\vspace{13mm}
+\begin{center}\includegraphics[width=.65\linewidth,height=73mm,keepaspectratio]{assets/SHIVISH_Stage5_Balanced_Interlocking_Lattice_REPEAT.png}\end{center}
+\vfill\begin{tabularx}{\linewidth}{@{}lX@{}}\sffamily\bfseries Archive ID & PAT-ARCH-001\\\sffamily\bfseries Reference date & 19 December 2026\\\sffamily\bfseries Classification & Historical design record / not production certification\\\sffamily\bfseries Evidence & Source tile, repeat swatch, SVG drafts and review boards\\\end{tabularx}
+\clearpage\nopagecolor\color{black}
+\begin{darkbox}\textbf{What this document preserves.} SHIVISH selected an architectural, restrained primary pattern direction---the Balanced Interlocking Lattice---while retaining three complementary botanical vine concepts. This volume preserves the reasoning, construction references, extant assets, and limits of the selections so future teams can distinguish the original work from later adaptations.\end{darkbox}
+\begin{notebox}\textbf{Authority boundary.} The selected pattern \emph{concept} is approved as a creative direction. The SVG tiles and demonstration repeats are \emph{provisional}; there is no evidenced production approval, substrate qualification, or release of certified print-ready artwork. This archive does not grant such authorization. The accompanying evidence is a record of surviving files, not proof of physical manufacturing tests.\end{notebox}
+\setcounter{tocdepth}{1}\tableofcontents\clearpage
+\section{Executive record of accomplishments}
+The pattern programme was created to give the SHIVISH visual identity depth without allowing ornament to overpower the house mark, product form or material. The work united three creative influences: architectural \emph{jaali} geometry associated with Jaipur, botanical rhythms that recall hand printing, and restrained open surfaces that allow texture and craftsmanship to speak. These are design influences and interpretations, not a claim that an individual motif is a documented historic regional pattern.
+
+\begin{longtable}{p{.28\linewidth}p{.42\linewidth}p{.23\linewidth}}\toprule
+\sffamily\bfseries Area & \sffamily\bfseries Documented accomplishment & \sffamily\bfseries Record status\\\midrule\endhead
+Pattern direction & Architectural, botanical and minimal-material directions evaluated as a coordinated language & Creative study recorded\\
+Primary motif & Balanced Interlocking Lattice chosen as the primary direction & Concept accepted\\
+Geometry & 120 by 120 nominal vector unit tile, 0.75-unit line reference & Working technical parameters\\
+Repeat field & Single tile and multi-cell swatch preserved in PNG and SVG & Digital study retained\\
+Density & Balanced density preferred to overly dense or overly sparse lattice & Design judgment recorded\\
+Botanical companions & Trailing Vine, Structured Vine, Sparse Vine retained separately & Concept family retained\\
+Color relationships & Sandstone linework over Heritage Ivory represented in lattice assets & Visual reference\\
+Future stewardship & Difference between chosen concept and certified manufacturing artwork documented & Archive control established\\\bottomrule\end{longtable}
+
+\section{The design philosophy}
+\subsection{Architecture as a source, not a costume}
+The architectural lattice is a contemporary house expression informed by geometric screens and the spatial rhythm of Jaipur architecture. The deliberate achievement is translation: taking the ideas of openness, repetition and measured symmetry into a discreet decorative language appropriate to a modern luxury house. The pattern must not be described as an authenticated reproduction of a particular historic monument unless that provenance is separately established.
+\subsection{Three interdependent visual languages}
+\begin{center}\begin{tikzpicture}[node distance=6mm, every node/.style={align=center,font=\sffamily\small},>=Latex]
+\node[rounded corners=2pt,fill=Umber,text=white,minimum width=11cm,minimum height=12mm] (p) {SHIVISH PATTERN LANGUAGE};
+\node[rounded corners=2pt,draw=Sand,fill=Ivory,minimum width=3.35cm,minimum height=16mm,below left=10mm and -1mm of p] (a) {Architectural lattice\\Structure and rhythm};
+\node[rounded corners=2pt,draw=Sand,fill=Ivory,minimum width=3.35cm,minimum height=16mm,right=4mm of a] (b) {Botanical forms\\Organic movement};
+\node[rounded corners=2pt,draw=Sand,fill=Ivory,minimum width=3.35cm,minimum height=16mm,right=4mm of b] (c) {Material restraint\\Negative space};
+\draw[-{Latex},color=Clay,thick] (p.south)--(a.north);\draw[-{Latex},color=Clay,thick] (p.south)--(b.north);\draw[-{Latex},color=Clay,thick] (p.south)--(c.north);
+\end{tikzpicture}\end{center}
+The architectural direction organizes a surface; the botanical direction offers life and movement; restraint ensures that a surface remains quiet enough to carry the house identity. None of these sources needs to appear on every product. The pattern system serves the identity rather than replacing it.
+\section{Primary selection: Balanced Interlocking Lattice}
+\subsection{Why the balanced version matters}
+The recorded choice favored a mid-density repeat. The design should feel legible when viewed from a distance, detailed when approached, and sufficiently open for material and color to remain visible. Dense repeats risk turning into undifferentiated texture; overly sparse repeats may lose the interlocking idea. The choice of a balanced lattice became the central design reference for subsequent pattern work.
+\img{SHIVISH_Stage5_Balanced_Lattice_Design_Review.png}{114mm}{Surviving design-review board. It documents a visual exploration of the selected geometric direction, not a fabric or print-production proof.}
+\subsection{Visual characteristics}
+The source tile uses a rounded, four-way interlocking figure. A central elongated contour reaches the centers of the tile's four edges, allowing the repeated lattice to produce a continuous, restrained rhythm. Curved transitions soften the geometric construction. The line is fine relative to the open field, and the chosen demonstration palette is Jaipur Sandstone on Heritage Ivory.
+\begin{notebox}\textbf{Important visual distinction.} The selected direction is the balanced lattice as a design concept. The existing image is a working visual reference; an approved designer may improve mathematical edge behavior, optical curvature and line consistency in later master artwork without erasing this historic selection.\end{notebox}
+\section{Tile anatomy and recorded measurements}
+\subsection{The preserved vector geometry}
+The tile SVG declares a \texttt{viewBox="0 0 120 120"}, with a displayed width and height of \texttt{120mm}. Its main path begins at $(60,0)$ and reaches $(120,60)$, $(60,120)$ and $(0,60)$ before closing. Cubic Bézier curves define the approach to each point. The working stroke width is \texttt{0.75}. The original SVG uses round joins and round caps, with no fill, over the Ivory background. These are \emph{observed properties of the archived file}, not externally imposed universal production specifications.
+\begin{center}\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}X@{}}\toprule
+\sffamily\bfseries Parameter & \sffamily\bfseries Recorded value / meaning\\\midrule
+Nominal tile space & 120 $\times$ 120 vector units\\
+SVG declared physical size & 120 mm $\times$ 120 mm in one provisional source SVG\\
+Line reference & 0.75 unit stroke; do not generalize to every material\\
+Path construction & Closed cubic Bézier contour, unfilled, stroked\\
+Demonstration colors & \texttt{\#D5B9A0} on \texttt{\#F3EDE3}\\
+Neighbor logic & Nine translated instances at offsets $-120,0,+120$ for x and y\\
+Evidence class & Provisional vector draft and corresponding visual renders\\\bottomrule\end{tabularx}\end{center}
+\subsection{How the tile repeats}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i in {0,1,2,3}{\foreach \j in {0,1,2}{\fill[Ivory] (\i*1.8,\j*1.8) rectangle ++(1.8,1.8);\draw[Sand!90,thin] (\i*1.8,\j*1.8) rectangle ++(1.8,1.8);}}
+\draw[Clay,thick,->] (0,-.35)--(7.2,-.35) node[right,black,font=\sffamily\scriptsize] {horizontal pitch};
+\draw[Clay,thick,->] (-.35,0)--(-.35,5.4) node[above,black,font=\sffamily\scriptsize] {vertical pitch};
+\end{tikzpicture}\end{center}
+\begin{notebox}\textbf{Reading the diagram.} Each square corresponds to one tile cell. The actual vector geometry and full repeat should be taken from the archived SVG and PNG assets rather than the explanatory grid. A seam aligned in a digital drawing is a necessary but not sufficient condition for a visually seamless printed or woven outcome.\end{notebox}
+\section{Tile study: the single unit}
+\begin{center}\includegraphics[width=.72\linewidth,height=143mm,keepaspectratio]{assets/SHIVISH_Stage5_Balanced_Interlocking_Lattice_TILE.png}\end{center}
+\textbf{Archival caption.} The surviving 800 $\times$ 800 pixel working tile preview gives the design a discrete, inspectable unit. It records the selected visual concept and proportions. Pixel dimensions are preview dimensions and do not establish its ideal physical printing size. The original SVG remains part of the package for geometric inspection.
+\section{Repeat-field study: how the units behave together}
+\img{SHIVISH_Stage5_Balanced_Interlocking_Lattice_REPEAT.png}{145mm}{Surviving 1200 $\times$ 1200 pixel raster repeat preview. The field reveals rhythm, density and spatial balance across many tile instances. It is a design study, not a calibrated print proof.}
+\subsection{Translation and continuity}
+The repeat-field SVG uses a \texttt{720 x 720} viewBox with a \texttt{120 x 120} pattern cell. That creates a six-by-six nominal repeat field. The source tile separately places copies of the motif in a 3-by-3 neighborhood around the central design. Both representations preserve the concept of a repeating unit, though their implementations are distinct and should be validated against one another if one is chosen as the definitive master.
+\subsection{What the repeat study demonstrated}
+\begin{itemize}
+\item The selected motif remains visually coherent when multiplied into a field rather than viewed as a single ornament.
+\item Negative space supports the quiet visual tone of the house.
+\item The curved and symmetric features create a recognizably architectural pattern with softer edges than a rigid grid.
+\item Fine linework and repeated junctions must be inspected again at final physical sizes, because a digital preview alone does not establish print or weave reliability.
+\end{itemize}
+\section{Botanical companion explorations}
+The botanical design research retained \textbf{three separate vine concepts}. These were not treated as competing finalists from which only one must survive. They represent distinct visual roles within the same restrained identity language.
+\img{shivish_botanical_vine_pattern_review_board.png}{145mm}{Surviving botanical pattern comparison board, preserving three retained concept names. It establishes visual intent; it is not source evidence for finalized seamless master tiles or production tests.}
+\subsection{Trailing Vine}
+The Trailing Vine direction introduces an organic sense of flow. It is the most naturally gestural of the three options, suitable for future development where a design needs gradual movement rather than rigid geometry. The achievement was recognizing that botanical identity can coexist with a structured parent pattern without being forced into the same repetition rhythm.
+\subsection{Structured Vine}
+The Structured Vine direction gives foliage a more governed arrangement. It is a bridge between architecture and botany: organic components contained within an orderly visual cadence. Its conceptual role is different from free trailing foliage, allowing future art direction to select a more precise botanical texture when needed.
+\subsection{Sparse Vine}
+The Sparse Vine direction preserves generous negative space. It can act as a quiet supporting accent where a dense repeat would overwhelm an object or surface. The retained concept establishes that the house's botanical vocabulary may include deliberate incompleteness and emptiness, not merely decorative coverage.
+\begin{notebox}\textbf{What was not decided.} These three botanical designs were retained as distinct \emph{concepts}. The surviving review board is not evidence of approved final vector paths, repeat dimensions, pattern scale, repeat-offset method, textile color separation or production-ready artwork.\end{notebox}
+\section{Role of the patterns within the SHIVISH identity}
+A pattern is a supporting asset, not a substitute for the parent wordmark or approved SH monogram. Pattern use must be subordinate to identity legibility, product function, material quality and user experience. A luxurious plain surface is valid. Ornament should have a reason to exist and should not be applied by default to every package, textile, interface or object.
+\begin{center}\begin{tikzpicture}[node distance=7mm, every node/.style={font=\sffamily\small,align=center},>=Latex]
+\node[fill=Umber,text=white,rounded corners=2pt,minimum width=10cm,minimum height=12mm] (a) {SHIVISH HOUSE IDENTITY / PRIMARY SIGNATURE};
+\node[draw=Sand,fill=Ivory,rounded corners=2pt,minimum width=9.1cm,minimum height=12mm,below=of a] (b) {Product form, material, utility and craftsmanship};
+\node[draw=Sand,fill=Ivory,rounded corners=2pt,minimum width=8.2cm,minimum height=12mm,below=of b] (c) {Balanced lattice and botanical supporting motifs};
+\draw[->,color=Clay,thick] (a)--(b);\draw[->,color=Clay,thick] (b)--(c);
+\end{tikzpicture}\end{center}
+\subsection{Recorded color intention}
+The existing balanced lattice previews show the fine Jaipur Sandstone line against Heritage Ivory. This use reinforces warmth and architectural delicacy. It does \emph{not} imply that every six-color palette combination or every background variant has been approved for pattern production. Any future alternative palette needs to be evaluated for contrast, legibility and the intended physical process.
+\section{Creative decisions and status ledger}
+\begin{longtable}{p{.33\linewidth}p{.29\linewidth}p{.30\linewidth}}\toprule
+\sffamily\bfseries Decision & \sffamily\bfseries Historical position & \sffamily\bfseries Permitted interpretation\\\midrule\endhead
+Pattern inspiration & Jaipur architecture, botanical printing, material restraint & Design reference directions\\
+Primary pattern & Balanced Interlocking Lattice chosen & Selected concept, not certified file\\
+Visual density & Balanced, measured repeat & Creative criterion, not a fixed production density across scales\\
+Lattice nominal pitch & 120 x 120 in archived SVG & Working design geometry\\
+Lattice nominal line & 0.75-unit SVG stroke & Working digital construction value\\
+Lattice colorway & Sandstone on Ivory shown & Archived study colorway\\
+Botanical concepts & Trailing, Structured and Sparse Vine retained & All three remain concept options\\
+Pattern production & No released physical production certification found in these records & Do not label approved for manufacture\\
+Pattern applications & General directions for material and surface consideration & Concepts only, no specific substrate release\\\bottomrule\end{longtable}
+\section{Historical assets and source lineage}
+The directory accompanying this report contains the actual study files copied from surviving SHIVISH project material. File names are kept intact so future researchers can match earlier design discussions and visual reviews to exact surviving examples.
+\begin{longtable}{p{.10\linewidth}p{.54\linewidth}p{.27\linewidth}}\toprule
+\sffamily\bfseries ID & \sffamily\bfseries Archived asset & \sffamily\bfseries Role\\\midrule\endhead
+A01 & \asset{SHIVISH_Stage5_Balanced_Interlocking_Lattice_TILE.png} & Single tile raster study\\
+A02 & \asset{SHIVISH_Stage5_Balanced_Interlocking_Lattice_REPEAT.png} & Repeated-field raster study\\
+A03 & \asset{SHIVISH_Stage5_Balanced_Interlocking_Lattice_TILE_PROVISIONAL.svg} & Provisional source geometry\\
+A04 & \asset{SHIVISH_Stage5_Balanced_Interlocking_Lattice_REPEAT_PROVISIONAL.svg} & Provisional repeat implementation\\
+A05 & \asset{SHIVISH_Stage5_Balanced_Lattice_Design_Review.png} & Creative evaluation board\\
+A06 & \asset{shivish_botanical_vine_pattern_review_board.png} & Three companion concepts\\\bottomrule\end{longtable}
+\begin{notebox}\textbf{Archive reproducibility.} Each accompanying file is included unchanged under \texttt{assets/}. The \texttt{MANIFEST\_SHA256.txt} contains content hashes that can be used to detect accidental edits or file corruption. The accompanying ZIP provides source LaTeX and a plain-text README; fonts are not bundled.\end{notebox}
+\section{Stewardship: what must remain distinguishable}
+\subsection{A chosen concept versus production authorization}
+This archive may be used to brief a new designer, explain the pattern origin, and compare future designs against the chosen direction. It is not a material specification for engraving, weaving, block printing, digital textile printing, embossing or laser etching. Any such implementation needs a future controlled asset and evidence specific to the process. Failure to preserve that distinction would turn a real accomplishment into an unsubstantiated claim.
+\subsection{Historical authenticity and change control}
+The original study files should be preserved as immutable history. Future certified files must have their own IDs, dates, test reports and authorization history rather than silently overwriting these studies. Modifications to color, line geometry, scale or density should document their intended use and relationship to the original chosen concept.
+\subsection{Intellectual property caution}
+The report documents SHIVISH's internal research and design direction. It is not a legal opinion on originality, copyright subsistence, freedom to operate or registration rights. Any important product use or licensing decision should be supported by appropriate rights and provenance checks rather than by the mere presence of a design in this archive.
+\section{Permanent reference summary}
+\begin{darkbox}\textbf{The enduring accomplishment.} SHIVISH established a coherent decorative vocabulary rather than merely collecting attractive motifs. The primary Balanced Interlocking Lattice translates architectural rhythm into a quiet, repeatable design; three distinct botanical vines retain complementary expressions of movement, order and whitespace. The house also preserved digital tile and repeat studies, documented their numerical construction, and maintained the essential boundary between selected creative direction and untested manufacturing masters. That combination of design vision, technical specificity and documentary care is the achievement recorded by this volume.\end{darkbox}
+\vspace{8mm}\textbf{Document control}\par
+\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}X@{}}\toprule
+Document identifier & PAT-ARCH-001\\
+Version & 1.0, retrospective compilation\\
+Issue date & 19 December 2026\\
+Relationship & SHIVISH Permanent Brand Foundations (Volume 01); Visual Identity and Logo Studies (Volume 02)\\
+Scope & Historical pattern concepts and repeat-tile studies only\\
+Founder approval & No new founder approval implied by publication\\
+Archive integrity & Accompanying file manifest and original working files\\\bottomrule\end{tabularx}
+\end{document}

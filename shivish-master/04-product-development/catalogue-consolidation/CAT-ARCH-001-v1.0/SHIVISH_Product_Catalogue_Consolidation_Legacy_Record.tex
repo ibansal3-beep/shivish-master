@@ -1,0 +1,196 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[margin=19mm,top=22mm,bottom=21mm]{geometry}
+\usepackage{fontspec,graphicx,xcolor,booktabs,longtable,tabularx,array,enumitem,microtype,needspace,multicol}
+\setmainfont{TeXGyrePagella}\setsansfont{Noto Sans}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+\usepackage{titlesec,fancyhdr,lastpage,hyperref,xurl,tcolorbox}
+\tcbuselibrary{breakable,skins}
+\definecolor{Ivory}{HTML}{F3EDE3}\definecolor{Umber}{HTML}{302C27}\definecolor{Sand}{HTML}{D5B9A0}\definecolor{Clay}{HTML}{885B50}\definecolor{Sage}{HTML}{5E6B51}\definecolor{Rule}{HTML}{DED3C8}
+\hypersetup{colorlinks=true,linkcolor=Umber,urlcolor=Clay,pdftitle={SHIVISH Product Catalogue Consolidation - Permanent Historical Record},pdfauthor={SHIVISH Heritage Archive}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=2pt}
+\titleformat{\section}{\Large\bfseries\sffamily\color{Umber}}{\thesection.}{.6em}{}[\color{Rule}\titlerule]
+\titleformat{\subsection}{\large\bfseries\sffamily\color{Umber}}{\thesubsection}{.5em}{}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\scriptsize\color{Clay} SHIVISH / CATALOGUE CONSOLIDATION ARCHIVE}\fancyhead[R]{\sffamily\scriptsize\color{Umber} CAT-ARCH-001 / V1.0}\fancyfoot[L]{\sffamily\scriptsize 19 DECEMBER 2026 / HISTORICAL RECORD}\fancyfoot[R]{\sffamily\scriptsize\thepage\ / \pageref{LastPage}}\renewcommand{\headrulewidth}{.3pt}
+\newtcolorbox{notebox}[1][]{enhanced,breakable,colback=Ivory,colframe=Sand,boxrule=.45pt,arc=1mm,left=3mm,right=3mm,top=2mm,bottom=2mm,#1}
+\newtcolorbox{darkbox}[1][]{enhanced,breakable,colback=Umber,colframe=Umber,coltext=white,boxrule=0pt,arc=1mm,left=4mm,right=4mm,top=3mm,bottom=3mm,#1}
+\begin{document}
+\thispagestyle{empty}\pagecolor{Ivory}\color{Umber}\vspace*{15mm}
+{\sffamily\large SHIVISH / HERITAGE ARCHIVE \hfill VOLUME 05}\par\vspace{16mm}
+{\fontsize{49}{58}\selectfont\bfseries SHIVISH}\par\vspace{2mm}
+{\sffamily\fontsize{19}{24}\selectfont PRODUCT CATALOGUE\\CONSOLIDATION}\par\vspace{7mm}\color{Clay}\rule{\linewidth}{1.1pt}\color{Umber}\par\vspace{10mm}
+{\fontsize{17}{24}\selectfont Permanent record of our P1.3 taxonomy, source-ID protection, duplicate audit and controlled catalogue-design decisions}\par\vspace{12mm}
+\begin{center}\includegraphics[width=.28\linewidth,height=47mm,keepaspectratio]{assets/SHIVISH_primary_monogram_colourway_v1.png}\end{center}\vfill
+\begin{tabularx}{\linewidth}{@{}p{.27\linewidth}X@{}}\sffamily\bfseries Archive reference & CAT-ARCH-001 / Version 1.0\\\sffamily\bfseries Record date & 19 December 2026\\\sffamily\bfseries Historical baseline & P1.3 audit as recorded 10--19 December 2026\\\sffamily\bfseries Status & Initial methodology and cases documented; complete consolidation not certified\\\sffamily\bfseries Authority & Descriptive historical record; not a product approval instrument\\\end{tabularx}
+\clearpage\nopagecolor\color{black}
+\begin{darkbox}\textbf{What SHIVISH accomplished.} We established an auditable method for converting the first-pass portfolio into a lasting catalogue without erasing a single original idea. We defined five record types, created permanent source-ID rules, identified eleven specific cross-family overlap cases, and specified the metadata, decisions and evidence needed for canonical records.\end{darkbox}
+\begin{notebox}\textbf{Evidence limit.} The historical figure of \textbf{663} refers to first-pass entries within \textbf{40 families} and \textbf{10 working departments}; it is \emph{not} a count of verified unique products. A full line-by-line 663-row export was not available in the surviving materials used for this volume. Therefore no complete source-to-canonical mapping or deduplicated total is claimed.\end{notebox}
+\tableofcontents\clearpage
+\section{Purpose, interpretation and standing}
+This fifth archive volume records the accomplishments of SHIVISH Product Development stage P1.3, \emph{Canonical Product Catalogue Consolidation}. Its purpose is preservation: a future steward should be able to distinguish the project's completed classification rules and initial audit findings from later catalogue decisions. This is a historical account, not a new decision or authorization. It does not approve sub-brands, products, manufacturing, food, wellness or regulated devices. SHIVISH is the parent house and SHIVISH LIVING is the approved consumer-facing brand.
+\subsection{Evidence vocabulary}
+\begin{tabularx}{\linewidth}{@{}p{.22\linewidth}X@{}}\toprule
+\textbf{Documented} & Expressly contained in a surviving dated project source.\\
+\textbf{Established method} & A working rule or classification standard already articulated, regardless of whether all records were processed.\\
+\textbf{Proposed} & A possible canonical home or relationship noted in an initial audit; not an accepted row-by-row mapping.\\
+\textbf{Pending verification} & Cannot be concluded from the surviving catalogue extracts.\\\bottomrule\end{tabularx}
+\section{Where catalogue consolidation sits in the programme}
+SHIVISH deliberately developed a broad product universe before choosing a launch range. P1.1 inventoried potential product and service families. P1.2 brought different age groups and safety distinctions into the discovery model. P1.3 then began to determine when entries describe genuinely different products, alternative versions, bundles, bespoke adaptations or simply the same object in different contexts. The original portfolio was arranged into \textbf{10 departments, 40 product families and 663 candidate entries}; these figures describe a historical exploration baseline rather than a certified SKU system.
+\begin{center}\begin{tikzpicture}[>=Latex, every node/.style={align=center,font=\sffamily\small},node distance=6mm]
+\node[draw=Sand,fill=Ivory,rounded corners,minimum width=10cm,minimum height=11mm] (a) {P1.1 / P1.2 \\ Historical exploratory universe: 663 first-pass entries};
+\node[draw=Clay,fill=Ivory,rounded corners,minimum width=10cm,minimum height=12mm,below=of a] (b) {P1.3 / Recorded accomplishment \\ five record types + ID policy + first overlap audit};
+\node[draw=Rule,dashed,rounded corners,minimum width=10cm,minimum height=12mm,below=of b] (c) {Future controlled canonical catalogue \\ verified mappings, counts, exceptions and approval};
+\draw[->,thick,color=Clay] (a)--(b);\draw[->,dashed,color=Clay] (b)--(c);
+\end{tikzpicture}\end{center}
+\textit{Figure 1.} A permanent distinction between the historic inventory, the completed consolidation \emph{framework}, and a future verified catalogue. The arrow is a governance dependency, not a claim that the third step was completed.
+\section{The five product-record types we established}
+\begin{longtable}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\toprule\textbf{Type} & \textbf{Definition and reason it matters}\\\midrule\endhead
+\textbf{Core product} & An independently specified product concept with its own stable identity. Prevents the same object from being counted as several core offerings merely because of use context.\\
+\textbf{Variant} & Size, material, color, fit, age-specific or functional version belonging to a core product. Retains design differences without inflating the unique-core count.\\
+\textbf{Bundle} & A curated set of products; its commercial identity is distinct from the identities of its components. Helps prevent double counting.\\
+\textbf{Bespoke configuration} & A customer-specific adaptation of an existing design. Commissions can be traceable without automatically becoming a new family.\\
+\textbf{Service / experience} & A professional activity or delivered experience, tracked distinctly from physical products. Prevents services from being counted as manufactured objects.\\\bottomrule\end{longtable}
+The classification is based on \emph{what the offering actually is}, not only where a customer encounters it. A travel context does not necessarily create a new product, and a ceremonial context does not necessarily create a new family.
+\section{Permanent identifier and lineage rules}
+\begin{darkbox}\textbf{Foundational preservation rule:} never silently delete, overwrite, renumber or reuse a source identifier. Preserve the source record, then add documented relationships to any subsequently accepted canonical record.\end{darkbox}
+\begin{enumerate}
+\item Retain every source identifier as a historical identifier even when it is merged, reclassified or superseded.
+\item Assign a permanent core identifier when a canonical product is formally established.
+\item Maintain explicit alias and source-to-canonical links; record the reason, editor, date and decision status.
+\item Preserve distinct identity for bundles, variants, bespoke work and experiences instead of making every mention a new core product.
+\item Mark each source as \emph{retained, mapped, split, reclassified} or \emph{unresolved}; preserve any exception for future adjudication.
+\end{enumerate}
+\subsection{Recorded illustrative relationship}
+\begin{center}\begin{tikzpicture}[>=Latex,every node/.style={font=\sffamily\small,align=center}]
+\node[draw=Sand,fill=Ivory,rounded corners,minimum height=12mm,minimum width=5cm] (s) {SHV-07-009\\Travel sleep mask / source entry};
+\node[draw=Clay,rounded corners,minimum height=12mm,minimum width=5cm,right=10mm of s] (t) {SHV-33-001\\Sleep mask / \emph{proposed} core};
+\draw[->,thick,Clay] (s)--node[above,font=\scriptsize]{illustrative alias}(t);
+\end{tikzpicture}\end{center}
+\textit{Figure 2.} A documented proposed example, \emph{not} an approved final migration. Both original IDs remain searchable under the stated preservation policy.
+\section{The eleven historical overlap studies}
+The following are the exact categories of overlap recorded in the first-pass audit. Their resolution descriptions remain working proposals. No row in this table should be treated as a completed canonical mapping.
+\small
+\begin{longtable}{@{}p{.22\linewidth}p{.25\linewidth}p{.46\linewidth}@{}}\toprule\textbf{Overlap} & \textbf{Recorded source IDs} & \textbf{Proposed distinction or classification}\\\midrule\endfirsthead\toprule\textbf{Overlap} & \textbf{Recorded source IDs} & \textbf{Proposed distinction or classification}\\\midrule\endhead
+\textbf{Bathrobe / robe} & 02-009; 11-013 & Apparel as proposed core; Home as secondary use.\\
+\textbf{Sleep masks} & 07-009; 33-001 & Rest as proposed core; travel as context or variant.\\
+\textbf{Jewellery storage} & 07-006; 36-002 & Determine whether travel case and long-term preservation case have separate functions.\\
+\textbf{Watch storage} & 07-007; 15-011; 36-003 & Evaluate watch-accessory primary home; tag travel and archival use.\\
+\textbf{Cable organization} & 07-012; 19-005; 19-011 & Technology accessory; travel as context.\\
+\textbf{Valet / desk trays} & 01-013; 06-005 & Check personal-storage versus desk-specific function.\\
+\textbf{Miniature paintings} & 22-009; 10-012 & Artwork core; record edition and uniqueness as attributes.\\
+\textbf{Family-history books} & 22-016; 36-009 & Heirloom-preservation core; bespoke editions separately linked.\\
+\textbf{Bridal garments} & 27-008--010; 11/12/13 related & Keep apparel, jewellery and footwear distinct; bridal is a ceremonial context.\\
+\textbf{Ceremonial trays} & 23-017; 01-001 & Home tray core unless distinct ceremonial function justifies a split.\\
+\textbf{Health wearables} & 39-011; 38-015/016 & Device core; separately assess medical or regulated intended purpose.\\
+\bottomrule\end{longtable}\normalsize
+\subsection{Why the cases were valuable}
+The audit exposed different kinds of catalogue ambiguity: exact-or-near duplicates (sleep masks); context differences (travel or bridal use); functional splits (travel versus archival storage); product versus medium (miniature art and its editions); and regulatory-intent distinctions (health wearables). It provided a test set for the eventual taxonomy without forcing premature decisions. No evidence supports a claim that the eleven cases have all been formally closed.
+\section{Catalogue fields and evaluation dimensions already specified}
+The existing work called for each canonical brief to connect product identity with user evidence, safety and feasibility. The recorded fields include: source ID, core ID, primary family, secondary cross-category tags, record type, intended use, user need, age/life-stage relevance, sensory attributes, materials, foreseeable hazards, evidence and review status.
+\begin{notebox}\textbf{Interpretation.} These are \emph{specified field requirements}, not proof that they were populated for all 663 original records. A supplier name, regulatory clearance or physical test must never be inferred from an empty field.\end{notebox}
+\begin{tabularx}{\linewidth}{@{}p{.27\linewidth}X@{}}\toprule\textbf{Field group} & \textbf{Why retained}\\\midrule
+\textbf{Identity and lineage} & Stable code, source aliases, product type, family, revision history, decision references.\\
+\textbf{Human purpose} & Need, use context, age and accessibility; avoids designing merely by department label.\\
+\textbf{Sensory / materials} & Comfort, texture, scent, sound, material construction; supports inclusive evaluation.\\
+\textbf{Safety and evidence} & Intended purpose, hazards, test requirements, data sources, regulatory considerations.\\
+\textbf{Development control} & Sample, supplier, test, packaging, cost, manufacturing status and approval gate when applicable.\\\bottomrule\end{tabularx}
+\section{Cross-category homes and future specialist-brand ideas}
+A central P1.3 question was how the full portfolio would relate to possible specialist practices such as fashion, jewellery and accessories, home/living, technology, hospitality and wellness. These were \emph{organizational explorations}, not approvals for six new public brands. A single canonical product may have one primary home and multiple use-context or cross-category tags. A future sub-brand name, legal company or marketing identity requires its own governance clearance.
+\section{Why this work will matter permanently}
+\begin{enumerate}
+\item \textbf{Continuity:} future staff can find a historical concept even when its preferred category changes.
+\item \textbf{Traceability:} decisions can be compared with their source records rather than relying on memory.
+\item \textbf{Honest opportunity counts:} variants and bundles do not inflate core-product totals.
+\item \textbf{Customer-centered design:} different user needs and uses are represented without proliferating unnecessary product types.
+\item \textbf{Governance:} product-family exploration never automatically creates authorized brands or regulated offerings.
+\item \textbf{Future measurement:} an unambiguous catalogue can eventually support samples, QR traceability, sourcing and lifecycle care.
+\end{enumerate}
+\section{Accomplishment ledger and evidence boundaries}
+\begin{longtable}{@{}p{.51\linewidth}p{.17\linewidth}p{.24\linewidth}@{}}\toprule\textbf{Historical achievement / item} & \textbf{Standing} & \textbf{Evidence basis}\\\midrule\endhead
+Five distinct record types defined & Established method & Phased master report, p. 19\\
+Original IDs retained as historical records & Established method & Phased master report, p. 19\\
+Eleven overlap categories identified & Documented study & Phased master report, p. 19\\
+Initial canonical-home suggestions & Proposed only & Phased master report, p. 19\\
+Need, age, sensory, use, hazards, evidence fields specified & Established method & Phased report, p. 41\\
+Source-to-canonical mapping rule articulated & Established method & Phased report, pp. 19, 41\\
+40 families / 10 departments / 663 entries & Historical count & Volume 04 + phased report\\
+All 663 source rows audited & Not evidenced & No full 663-row file supplied\\
+Verified deduplicated core count & Not evidenced & Explicitly unknown in reports\\
+Canonical catalogue governance approval & Not evidenced & P1.3 remains in progress\\\bottomrule\end{longtable}
+\section{Stewardship and archival handling}
+\subsection{Preserve the baseline without rewriting it}
+Keep this report immutable as Version 1.0 of the historical account. If more source records or approvals appear, create a dated corrigendum or successor version; do not retrospectively invent an acceptance or silently overwrite the description of what was known in December 2026. Link future catalogue exports to their source datasets and change logs.
+\subsection{Recommended future archive bundle structure}
+\begin{tabularx}{\linewidth}{@{}p{.35\linewidth}X@{}}\toprule\textbf{Artifact} & \textbf{Function}\\\midrule
+This PDF + LaTeX & Readable historical interpretation and editable provenance narrative.\\
+Historical 40-family CSV & Family-level mapping and original naming reference.\\
+Phased master source PDF & Dated evidence for P1.3 definition, overlap cases and completion boundary.\\
+Volume 04 source PDF & Dated evidence for the inventory baseline and its limitations.\\
+SHA-256 manifest & Detects accidental changes to preserved digital evidence.\\\bottomrule\end{tabularx}
+\section{Source and authority register}
+\begin{enumerate}
+\item \textbf{SHIVISH Complete Phased Brand Report, 11 December 2026}, ``P1.3: consolidate, do not discard,'' pp. 19 and 41. Main surviving record of five types, eleven overlaps, ID policy and status.
+\item \textbf{SHIVISH Product-Family Inventories Permanent Report, Volume 04, 19 December 2026}. Family-level inventory and baseline limitations.
+\item \textbf{SHIVISH 40-Family Historical Register (CSV), 19 December 2026 archival extraction}. Contains 40 named family rows and department-level baseline data, not the original 663 line items.
+\end{enumerate}
+\begin{notebox}\textbf{Provenance warning.} The original full machine-readable 663-line inventory and approved version of a final canonical master catalogue were not part of the verified material for this archive. Historical decisions reproduced here are attributed to dated reports rather than reconstructed signatures.\end{notebox}
+\section{Final archival finding}
+\begin{darkbox}\textbf{The permanent achievement of P1.3 so far is a trustworthy consolidation framework and a documented first audit, not a finished catalogue.} SHIVISH established what counts as a core product, how alternatives are represented, how historic IDs survive migration and how ambiguity is made visible. That intellectual and governance work deserves preservation independently of future reconciliation results.\end{darkbox}
+\clearpage
+\section*{Appendix A / The historical family index}\addcontentsline{toc}{section}{Appendix A / The historical family index}
+This table makes the catalogue-consolidation record navigable across the original 40 families without claiming row-level product reconciliation. Department-level counts are available in Volume 04 and the bundled CSV.
+\small\begin{longtable}{@{}p{.10\linewidth}p{.60\linewidth}p{.25\linewidth}@{}}\toprule\textbf{ID} & \textbf{Family} & \textbf{Working department}\\\midrule\endfirsthead\toprule\textbf{ID} & \textbf{Family} & \textbf{Working department}\\\midrule\endhead
+01 & Home Objects \& Décor & Home \& Spaces\\
+02 & Textiles \& Soft Living & Home \& Spaces\\
+03 & Table, Kitchen \& Hospitality & Home \& Spaces\\
+09 & Furniture \& Spatial Living & Home \& Spaces\\
+18 & Garden \& Outdoor Living & Home \& Spaces\\
+35 & Home Fixtures \& Hardware & Home \& Spaces\\
+07 & Travel \& Personal Accessories & Fashion \& Accessories\\
+11 & Clothing \& Apparel & Fashion \& Accessories\\
+13 & Footwear & Fashion \& Accessories\\
+14 & Bags \& Leather Goods & Fashion \& Accessories\\
+20 & Eyewear \& Optical Accessories & Fashion \& Accessories\\
+29 & Weather \& Seasonal Essentials & Fashion \& Accessories\\
+12 & Jewellery \& Personal Adornment & Jewellery \& Timepieces\\
+15 & Watches \& Timepieces & Jewellery \& Timepieces\\
+27 & Bridal \& Ceremonial & Jewellery \& Timepieces\\
+04 & Bath, Body \& Personal Rituals & Beauty, Health \& Wellness\\
+05 & Scent \& Atmosphere & Beauty, Health \& Wellness\\
+16 & Beauty \& Cosmetics & Beauty, Health \& Wellness\\
+26 & Fine Fragrance \& Perfumery & Beauty, Health \& Wellness\\
+24 & Fitness, Movement \& Recovery & Beauty, Health \& Wellness\\
+33 & Rest, Sleep \& Recovery & Beauty, Health \& Wellness\\
+39 & Personal Health \& Wellness & Beauty, Health \& Wellness\\
+21 & Food, Staples, Snacks \& Beverages & Food, Nutrition \& Beverages\\
+40 & Nutritional Supplements & Food, Nutrition \& Beverages\\
+08 & Family \& Childhood & Family \& Companions\\
+17 & Pet Living & Family \& Companions\\
+28 & Maternity \& Newborn & Family \& Companions\\
+22 & Art, Books \& Cultural Objects & Culture, Creativity \& Leisure\\
+31 & Games, Leisure \& Recreation & Culture, Creativity \& Leisure\\
+32 & Music \& Creative Instruments & Culture, Creativity \& Leisure\\
+30 & Flowers \& Botanical Living & Culture, Creativity \& Leisure\\
+06 & Work, Study \& Organization & Work, Technology \& Mobility\\
+19 & Lifestyle Technology \& Accessories & Work, Technology \& Mobility\\
+34 & Mobility \& Journey & Work, Technology \& Mobility\\
+38 & Devices, Electronics \& Intelligent Living & Work, Technology \& Mobility\\
+10 & Collectible Craft \& Bespoke & Bespoke, Heirlooms \& Collectibles\\
+36 & Memory \& Heirloom Preservation & Bespoke, Heirlooms \& Collectibles\\
+37 & Corporate \& Institutional Bespoke & Bespoke, Heirlooms \& Collectibles\\
+23 & Celebration \& Gifting & Celebration \& Architectural Craft\\
+25 & Architectural \& Interior Materials & Celebration \& Architectural Craft\\
+\bottomrule\end{longtable}\normalsize
+\section*{Appendix B / A reusable audit-row template}\addcontentsline{toc}{section}{Appendix B / A reusable audit-row template}
+The following is a blank \emph{template}, not evidence of completed review. It may be copied into a governed product register without altering this historical record.
+\par\medskip
+\begin{tabularx}{\linewidth}{@{}p{.33\linewidth}X@{}}\toprule\textbf{Required entry} & \textbf{Value to be recorded by reviewer}\\\midrule
+Source-ID / source description & \rule{55mm}{.3pt}\\
+Core-ID / primary family & \rule{55mm}{.3pt}\\
+Record type / variant, bundle, service & \rule{55mm}{.3pt}\\
+Aliases / use tags & \rule{55mm}{.3pt}\\
+Decision: retained / mapped / split / reclassified / unresolved & \rule{55mm}{.3pt}\\
+Reason and supporting evidence & \rule{55mm}{.3pt}\\
+Review owner / date / revision & \rule{55mm}{.3pt}\\
+Authority / approval record & \rule{55mm}{.3pt}\\\bottomrule\end{tabularx}
+\par\vspace{9mm}\begin{center}\color{Clay}\rule{.7\linewidth}{.5pt}\\[3mm]{\sffamily\small SHIVISH / Heritage Archive / Volume 05 / End of preserved record}\end{center}
+\end{document}
