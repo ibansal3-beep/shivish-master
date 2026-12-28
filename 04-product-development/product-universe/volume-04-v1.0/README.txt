@@ -1,0 +1,1 @@
+SHIVISH Heritage Archive Volume 04: Product-family inventories. Compile with XeLaTeX twice. The CSV preserves all 40 family-level names/IDs and departmental counts. It does not contain the full 663 candidate descriptions. Source PDF is included for evidence. 19 December 2026.

@@ -1,0 +1,222 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=24mm,bottom=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Liberation Serif}
+\setsansfont{Arimo}
+\usepackage{xurl,microtype,enumitem,booktabs,longtable,tabularx,array,graphicx,xcolor,tikz,hyperref,fancyhdr,lastpage,titlesec,multicol}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{ivory}{HTML}{F3EDE3}\definecolor{umber}{HTML}{302C27}\definecolor{sand}{HTML}{D5B9A0}\definecolor{clay}{HTML}{885B50}\definecolor{sage}{HTML}{5E6B51}\definecolor{mist}{HTML}{EEE9E2}
+\hypersetup{colorlinks=true,urlcolor=clay,linkcolor=umber,pdfauthor={SHIVISH archival compilation},pdftitle={SHIVISH Global Economic Research - Permanent Historical Record}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlist[itemize]{leftmargin=*,topsep=2pt,itemsep=2pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\footnotesize SHIVISH / INSTITUTIONAL ARCHIVE}\fancyhead[R]{\sffamily\footnotesize BA1 -- GLOBAL ECONOMIC RESEARCH}\fancyfoot[L]{\sffamily\footnotesize ECON-ARCH-001 \quad VERSION 1.0}\fancyfoot[R]{\sffamily\footnotesize \thepage\ / \pageref{LastPage}}\renewcommand{\headrulewidth}{0.35pt}
+\titleformat{\section}{\Large\bfseries\color{umber}}{\thesection}{0.65em}{}[\vspace{-4pt}\color{sand}\rule{\linewidth}{1pt}]
+\titleformat{\subsection}{\large\bfseries\color{umber}}{\thesubsection}{0.55em}{}
+\newcommand{\eyebrow}[1]{{\sffamily\footnotesize\color{clay}\MakeUppercase{#1}}}
+\newcommand{\status}[1]{\fcolorbox{sand}{ivory}{\hspace{3pt}\sffamily\small #1\hspace{3pt}}}
+\newcommand{\source}[1]{{\footnotesize\color{clay}[#1]}}
+\newcommand{\tight}{\vspace{-4pt}}
+\begin{document}
+\thispagestyle{empty}
+\vspace*{15mm}
+\eyebrow{SHIVISH / Heritage Archive / Volume 06}\par
+\vspace{13mm}
+{\fontsize{43}{48}\selectfont\bfseries\color{umber} GLOBAL\\ ECONOMIC\\ RESEARCH}\par
+\vspace{9mm}
+{\Large\color{clay}Permanent record of the BA1 research programme}\par
+\vspace{14mm}
+\begin{tikzpicture}
+\fill[ivory] (0,0) rectangle (\linewidth,3.7);
+\draw[clay,line width=1.2pt] (0.5,0.6)--(13.3,0.6);
+\foreach \x/\lab in {1.5/20,4.6/22,7.7/830,10.8/463}{\draw[umber,fill=ivory,line width=1pt] (\x,1.85) circle (0.64);\node[font=\large\bfseries,text=umber] at (\x,1.87){\lab};}
+\foreach \x/\lab in {1.5/Countries,4.6/ISIC sections,7.7/Hierarchical records,10.8/ISIC classes}{\node[font=\scriptsize\sffamily,text=umber,align=center] at (\x,0.85){\lab};}
+\end{tikzpicture}
+\vfill
+{\sffamily\small\textbf{Reference} ECON-ARCH-001\quad\textbf{Version} 1.0\quad\textbf{Record date} 19 December 2026}\par
+{\small\color{umber}Historical evidence register \textbullet\ Research accomplishments \textbullet\ Status and provenance}\par
+\vspace{8mm}
+{\footnotesize\color{clay}An archival account of the work undertaken, not a new research approval, certification or authorization.}\par
+\clearpage
+\section*{Record stewardship and reading note}
+This volume is written for future custodians of SHIVISH. It records what the BA1 programme \emph{accomplished}, the rationale for its research structure, and the limits of the supporting evidence. Its prose and diagrams are intended to be understood without a spoken presentation.
+
+\textbf{Record type:} historical synthesis. \textbf{As-of date:} 19 December 2026. \textbf{Institutional scope:} BA1 -- Global Economic Universe Exploration. \textbf{Authority:} descriptive only. It does not amend the House Constitution, the Foundation Charter, or the Governance Master Workbook.
+
+\textbf{Source priority.} The dated 18 December 2026 final BA1 summary is the controlling source for the programme's end-of-cycle disposition; the 13 December 2026 BA1.24 register report is preserved as an earlier working-state snapshot. These are project records, not substitutes for independently re-inspecting the native international and national source workbooks. \source{S1,S2}
+
+\textbf{Approval vocabulary.} \emph{Reported} means a source document states an accomplishment; \emph{administratively concluded} means the research summary was issued; \emph{technically certified} means technical evidence and authorization were fully accepted. The latter was \textbf{not} recorded for BA1. \source{S1}
+
+\tableofcontents
+\clearpage
+\section{Executive historical statement}
+SHIVISH undertook BA1 as a deliberate attempt to survey the breadth of economic activity before narrowing commercial ambitions. Rather than assuming its eventual products or services would remain inside a small set of conventional luxury categories, BA1 created a structured basis for understanding possible industries, classifications and national contexts while preserving the founder's approval rights. \source{S1}
+
+The end-of-cycle report records \textbf{20 independent national studies}, two more detailed national extensions (India and France), an international ISIC Revision 5 assessment, an international classification master register, and the beginnings of a national crosswalk inventory. The final report was issued on \textbf{18 December 2026}. It described the research phase as administratively concluded \emph{with requirements carried forward}, and explicitly declined to claim technical certification or governance closure. \source{S1}
+
+\begin{center}
+\begin{tikzpicture}[node distance=3mm, every node/.style={align=center}]
+\node[draw=sand,fill=ivory,rounded corners=2pt,text width=3cm,minimum height=1.45cm] (a) {\textbf{National landscape}\\20 separate country files};
+\node[draw=sand,fill=ivory,rounded corners=2pt,right=of a,text width=3cm,minimum height=1.45cm] (b) {\textbf{Common reference}\\ISIC Revision 5};
+\node[draw=sand,fill=ivory,rounded corners=2pt,right=of b,text width=3cm,minimum height=1.45cm] (c) {\textbf{Controlled register}\\Codes / notes / sources};
+\node[draw=sand,fill=ivory,rounded corners=2pt,right=of c,text width=3cm,minimum height=1.45cm] (d) {\textbf{Opportunity work}\\Exploratory only};
+\draw[-{Latex},clay,thick] (a)--(b);\draw[-{Latex},clay,thick] (b)--(c);\draw[-{Latex},clay,thick] (c)--(d);
+\end{tikzpicture}
+\end{center}
+\textit{Figure 1.} The research architecture. This is a conceptual reconstruction of BA1's documented sequence, not evidence that all national-to-ISIC links were finalized. \source{S1,S2}
+
+\section{Why BA1 was undertaken}
+The historical purpose was expansive but controlled: establish a vocabulary for economic sectors and compare national taxonomies without treating the existence of an industry as evidence that SHIVISH should enter it. The method made it possible to preserve options for products, experiences, services and future models while retaining governance restrictions and safety screening. These points summarize the research direction described by BA1, rather than constituting a commercial decision. \source{S1,S2}
+
+BA1's lasting contribution is therefore a \emph{research and traceability framework}: one can revisit a sector, its classification, original country context, source version, and unresolved equivalence questions without confusing exploratory research with brand permission.
+
+\section{National exploration: twenty independent records}
+BA1.01--BA1.20 record the broad national research. The 20 countries preserved by the earlier controlled register are listed below. Their individual records were intended to remain separate, with separate versions and evidence, not collapsed into a single undifferentiated country row. \source{S1,S2}
+
+\begin{longtable}{@{}r p{5.5cm} r p{5.5cm}@{}}
+\toprule\textbf{No.}&\textbf{Country}&\textbf{No.}&\textbf{Country}\\\midrule\endhead
+01&India&11&United Arab Emirates\\
+02&France&12&Singapore\\
+03&United States&13&Denmark\\
+04&United Kingdom&14&Sweden\\
+05&Germany&15&Netherlands\\
+06&Japan&16&Australia\\
+07&Switzerland&17&Canada\\
+08&Italy&18&Israel\\
+09&China&19&Brazil\\
+10&South Korea&20&Saudi Arabia\\\bottomrule
+\end{longtable}
+
+\textbf{Historical scope note.} The final BA1 summary reports broad research for all 20, but the standalone source files for each country are not included in this archive package. The 13 December report specifically says historical texts and evidence archives had not all been imported into the workbook. Their continued listing establishes reference retention, not independent verification of complete national codebooks. \source{S1,S2}
+
+\subsection{BA1.21 and BA1.22: targeted depth}
+After the 20-country overview, India and France were examined as distinct full-economy extensions. This broadened the landscape beyond categories the brand had already considered. Their original national classification baselines remain separate from the common ISIC framework; equivalence cannot be presumed simply because two codes describe similar activities. \source{S1}
+
+\section{International backbone: ISIC Revision 5}
+BA1.23 established the International Standard Industrial Classification, Revision 5, as the common reference. The historical research recorded the hierarchy below. A hierarchy is not the same as a permission list; it is a system for classifying economic activities. \source{S1,S2}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lrrp{5.8cm}@{}}\toprule
+\textbf{Level}&\textbf{Records}&\textbf{Share of total}&\textbf{Role in the hierarchy}\\\midrule
+Section&22&2.65\%&Broad activity domain\\
+Division&87&10.48\%&Subdivision of the section\\
+Group&258&31.08\%&More detailed activity aggregation\\
+Class&463&55.78\%&Most specific level counted here\\\midrule
+\textbf{Total}&\textbf{830}&\textbf{100\%}&\textbf{All four hierarchical levels combined}\\\bottomrule
+\end{tabular}\end{center}
+\textit{Table 1.} The 830 total is \textbf{22 + 87 + 258 + 463}; it is not a count of 830 industry classes. The separate reported total of 463 explanatory notes refers to source content, not additional classes. The December 18 final summary records 830 classification records and 463 explanatory notes in BA1.24. \source{S1}
+
+\begin{center}
+\begin{tikzpicture}[x=0.022cm,y=0.8cm]
+\foreach \y/\v/\lab/\c in {3/22/Sections/sand,2/87/Divisions/sand,1/258/Groups/clay,0/463/Classes/umber}{
+\fill[\c] (0,\y) rectangle (\v,\y+.54);\node[anchor=east,font=\small] at (-8,\y+.27){\lab};\node[anchor=west,font=\small] at (\v+7,\y+.27){\v};}
+\end{tikzpicture}\end{center}
+\textit{Figure 2.} ISIC hierarchy counts reproduced from the project record. Bars are scaled against the same count axis; they show relative record numbers, not sector importance. \source{S1,S2}
+
+\section{BA1.24: the evolving master register}
+The international register became a controlled structured data project rather than a narrative-only study. The early report dated \textbf{13 December 2026} described an eight-worksheet Excel workbook with a populated \textbf{120/830} working subset (14.46\%). It preserved 20 national reference slots, provenance fields, hierarchy links, restricted-sector flags and open-issue controls. It did \emph{not} claim official source authentication of that subset. \source{S2}
+
+\subsection{Eight-worksheet architecture, as recorded on 13 December}
+\begin{longtable}{@{}p{0.7cm}p{3.7cm}p{10cm}@{}}\toprule
+\textbf{No.}&\textbf{Worksheet}&\textbf{Purpose recorded in the early report}\\\midrule\endhead
+01&Dashboard&Completeness, missing rows, validation indicators and closure status\\
+02&ISIC Register&Codes, titles, hierarchy, provenance, mapping and preliminary screening\\
+03&Country References&Twenty separate national references and source-version fields\\
+04&Official Notes&Explanatory notes, inclusion and exclusion data fields\\
+05&Rev4 Correspondence&Correspondence evidence and illustrative examples\\
+06&Sources&Source addresses, versions, retrieval results and limitations\\
+07&Open Issues&Outstanding actions and acceptance evidence\\
+08&Control \& Instructions&Workbook version, handling rules and authorization boundaries\\\bottomrule
+\end{longtable}
+
+\subsection{Two historical milestones, not a contradiction to erase}
+\begin{center}\begin{tabularx}{\linewidth}{@{}p{2.4cm}X X@{}}\toprule
+&\textbf{13 December 2026 -- working snapshot} &\textbf{18 December 2026 -- final BA1 summary}\\\midrule
+Register scale&120/830 populated; 8 worksheets&830 classification records reported\\
+Notes&Official explanatory notes not imported in early workbook&463 explanatory notes reported verified against uploaded UN publication\\
+Status&Partial, not authenticated&Research summary issued; final source comparison and technical closure still outstanding\\
+Interpretation&Early workbook state&Later programme accomplishment, without full technical certification\\\bottomrule\end{tabularx}\end{center}
+The two dated documents represent an \emph{evolving record}, not proof that the early workbook and final register are the same native file or version. The later report says the 830 records and 463 notes were verified against an uploaded UN publication; those original data files are \emph{not bundled here}, and the report still requires comparison against the UNSD Excel release dated 3 November 2026. This archive therefore attributes the claim precisely instead of independently endorsing it. \source{S1,S2}
+
+\section{BA1.25: national crosswalk inventory}
+BA1.25 commenced a country-source inventory across 20 jurisdictions. The final summary reports imports of \textbf{complete UK SIC 2026 and Canadian NAICS 2022 hierarchies} and initiation of correspondence research. This is an accomplishment in source capture and methodology, not proof that 20 complete national codebooks or validated national-to-ISIC mappings exist. \source{S1}
+
+\begingroup\sloppy
+Recorded methodological achievements include retaining national classification versions independently, recording correspondence evidence, and identifying UK and Canadian mapping questions for later reconciliation. The documented UK correspondence discrepancy involves code \texttt{66129}; its presence in the issue log exemplifies why row-level provenance matters. \source{S1}\par\endgroup
+
+\section{Accomplishment ledger: BA1 stages}
+\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}p{2.0cm}p{5.3cm}p{3.1cm}p{4.5cm}@{}}\toprule
+\textbf{Reference}&\textbf{Recorded accomplishment}&\textbf{Evidence state}&\textbf{Interpretation}\\\midrule\endhead
+BA1.01--20&Twenty national economic studies&Reported in final summary&Broad exploration completed\\
+BA1.21&India full-economy extension&Reported in final summary&Dedicated national extension\\
+BA1.22&France full-economy extension&Reported in final summary&Dedicated national extension\\
+BA1.23&International ISIC Rev.5 assessment&Hierarchy recorded&Reference baseline established\\
+BA1.24&Master register; 830 records and 463 notes reported&Later summary, technical acceptance open&Substantial register work, not certified closure\\
+BA1.25&20-country source inventory; UK/Canada hierarchy imports&Reported in final summary&Crosswalk work initiated, not complete\\
+BA1.26&Opportunity extraction&Not completed&Workstream defined only\\
+BA1.27&Global gap assessment&Preliminary&Framework and early inquiry\\
+BA1.28&Duplication/relationship analysis&Not completed&Workstream defined only\\
+BA1.29&Restricted-sector register&Preliminary&Early screening framework\\
+BA1.30&Verification/closure&Not completed&Closure framework and outstanding obligations\\\bottomrule
+\end{longtable}
+\textit{Table 2.} A historical accountability map. It includes later-stage headings so future readers do not mistake their existence for successful execution. \source{S1}
+
+\section{Working methods established}
+\subsection{Independent country references}
+No national classification is silently substituted for another. Countries retain separate record identities even where a crosswalk indicates a similar activity. The comparison is evidence-linked and capable of being revised independently. \source{S1,S2}
+\subsection{Stable provenance and version control}
+The BA1.24 workbook architecture explicitly recorded source versions, correspondence origins, open issues and workbook control instructions. This permits a new release to be compared to its predecessor without changing historical claims retroactively. \source{S2}
+\subsection{Separation of research from authorization}
+Classification does not imply commercial approval. Restricted-sector flags were preliminary screening information rather than a legal or constitutional decision. This remains a central protection for a long-term house exploring many industries. \source{S1}
+\subsection{Evidence-led completeness}
+The early register tracked imported records, duplicates, parent references, source-authenticated entries and note coverage. The December 13 report recorded no duplicate codes among its 120 working rows and no missing parent references \emph{among those populated rows}; those structural checks were not independent authentication of the full register. \source{S2}
+
+\section{Decisions and restrictions that survive BA1}
+\begin{itemize}
+\item The BA1 research summary is \textbf{issued}; the programme is administratively concluded at the report level. \source{S1}
+\item BA1 technical completion is \textbf{not certified}; governance closure remains pending verification and authorization. \source{S1}
+\item No new consumer-facing SHIVISH brands and no new operating companies were approved as a consequence of this research. \source{S1}
+\item The Foundation Charter and Constitution remain unchanged. The Governance Master Workbook remains subject to its own controls. \source{S1}
+\item Open research issues must retain their IDs and supporting evidence; preliminary mappings are not approved findings. \source{S1}
+\end{itemize}
+
+\section{Outstanding verification preserved, not concealed}
+This volume records the limitations because faithful preservation matters more than a flattering completion claim.
+\begin{longtable}{@{}p{2.0cm}p{12.8cm}@{}}\toprule
+\textbf{BA1 scope}&\textbf{Documented outstanding requirement at the final-report date}\\\midrule\endhead
+24&Compare master register with UNSD 3 Nov 2026 Excel release; final technical verification and closure authorization\\
+25&Import remaining 18 national codebooks; validate ISIC mappings; resolve UK code 66129 discrepancy and Canadian equivalences; verify source versions\\
+26&Detailed country opportunity extraction\\
+27&Comprehensive global economic gap assessment\\
+28&Complete cross-country duplicate and relationship analysis\\
+29&Formal restricted-sector review and governance screening\\
+30&Independent verification, evidence reconciliation, acceptance document and authorization\\\bottomrule\end{longtable}
+\source{S1}
+
+These requirements are historical obligations recorded by the BA1 team. They need not prevent other SHIVISH planning work, but they cannot be written out of the evidence trail.
+
+\section{How future SHIVISH custodians should use this volume}
+Use this volume to orient people to \emph{why} BA1 exists, \emph{which} country and classification workstreams were covered, \emph{what} artifacts and counts were reported, and \emph{which} claims still depended on verification. When a future decision relies on an economic activity, consult its actual current country codebook, classification notes, crosswalk evidence, regulatory screening and approved governance record. Do not infer business eligibility from a historical taxonomy.
+
+Maintain a separate current working register for updates. Preserve this volume unchanged as an as-of snapshot; issue a subsequent dated addendum or version whenever verification evidence materially changes the history.
+
+\section{Source and custody register}
+\begin{longtable}{@{}p{1.4cm}p{5.1cm}p{7.9cm}@{}}\toprule
+\textbf{ID}&\textbf{Preserved document}&\textbf{What it establishes and what it does not}\\\midrule\endhead
+S1&Final BA1 Research Summary (18 Dec 2026)&Controlling 18 Dec final research disposition, declared accomplishments, carried-forward items and restrictions. Does not include native national and UNSD source files.\\
+S2&BA1.24 Working Register Report (13 Dec 2026)&13 Dec working snapshot: eight-sheet architecture, 120 populated rows, early verification status and 20-country list. Not the same as the later reported complete register.\\\bottomrule\end{longtable}
+
+\textbf{Custody instruction.} Preserve the text sources supplied in the ZIP, the editable \LaTeX{} source, this rendered PDF, and the checksum manifest together. Native registers and primary source spreadsheets are not included and should be added by a custodian only when verified copies are recovered. Do not silently retitle, backdate or replace the early sources.
+
+\textbf{External reference mentioned in S2:} \url{https://unstats.un.org/unsd/econstats/classifications/isic}. This was a reference used during research; it is not evidence of a new live verification conducted for this volume.
+
+\section{Permanent archival disposition}
+\eyebrow{Historical conclusion}
+
+\textbf{BA1 established a global economic research framework, examined twenty national contexts, adopted ISIC Revision 5 as an organizing reference, advanced an international master register, and started controlled national classification comparisons.} The December 18 summary was issued with its remaining verification requirements intact. The proper long-term legacy is both the substantive research and the discipline of separating researched possibilities from actual authorizations. \source{S1,S2}
+
+\vspace{8mm}\hrule\vspace{5mm}
+{\sffamily\footnotesize RECORD CONTROL \textbullet\ ECON-ARCH-001 \textbullet\ Volume 06 \textbullet\ Version 1.0 \textbullet\ 19 December 2026}
+
+{\footnotesize Produced as a documentary compilation of available SHIVISH project sources. Not founder-ratified by the mere act of producing this report.}
+\end{document}

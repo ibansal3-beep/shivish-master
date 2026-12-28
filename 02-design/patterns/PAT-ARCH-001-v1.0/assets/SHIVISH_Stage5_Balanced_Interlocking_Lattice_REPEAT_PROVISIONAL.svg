@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+<title>SHIVISH — Balanced Interlocking Lattice Repeated Swatch</title>
+<defs><pattern id="repeat" patternUnits="userSpaceOnUse" width="120" height="120"><path d="M 60 0 C 65 16 72 19 79 26 C 85 39 98 55 120 60 C 104 65 101 72 94 79 C 81 85 65 98 60 120 C 55 104 48 101 41 94 C 35 81 22 65 0 60 C 16 55 19 48 26 41 C 39 35 55 22 60 0 Z" fill="none" stroke="#D5B9A0" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" /></pattern></defs>
+<rect width="720" height="720" fill="#F3EDE3"/><rect width="720" height="720" fill="url(#repeat)"/>
+</svg>
